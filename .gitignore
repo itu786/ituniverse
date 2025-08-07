@@ -1,0 +1,5 @@
+app/public/wp-content/uploads/ 
+logs/ 
+*.log 
+node_modules/ 
+.DS_Store 

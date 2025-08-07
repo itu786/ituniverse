@@ -1,0 +1,21 @@
+[Wed Aug 06 14:31:58.824486 2025] [fcgid:warn] [pid 11732:tid 1312] [client 127.0.0.1:5128] mod_fcgid: read timeout from pipe, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woocommerce&tab=search&type=term
+[Wed Aug 06 14:31:58.824486 2025] [core:error] [pid 11732:tid 1312] [client 127.0.0.1:5128] End of script output before headers: admin-ajax.php, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woocommerce&tab=search&type=term
+[Wed Aug 06 14:33:22.208087 2025] [fcgid:warn] [pid 11732:tid 1316] [client 127.0.0.1:5243] mod_fcgid: read timeout from pipe, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woocommerce&tab=search&type=term
+[Wed Aug 06 14:33:22.208839 2025] [core:error] [pid 11732:tid 1316] [client 127.0.0.1:5243] End of script output before headers: admin-ajax.php, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woocommerce&tab=search&type=term
+[Wed Aug 06 14:35:38.113894 2025] [fcgid:warn] [pid 11732:tid 1324] [client 127.0.0.1:5466] mod_fcgid: read timeout from pipe, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woo&tab=search&type=term
+[Wed Aug 06 14:35:38.113894 2025] [core:error] [pid 11732:tid 1324] [client 127.0.0.1:5466] End of script output before headers: admin-ajax.php, referer: http://ituniverse.local/wp-admin/plugin-install.php?s=woo&tab=search&type=term
+[Wed Aug 06 14:37:36.352733 2025] [access_compat:error] [pid 11732:tid 1312] [client 127.0.0.1:5570] AH01797: client denied by server configuration: C:/Users/Admin/Documents/sites/ituniverse/app/public/wp-content/uploads/woocommerce_uploads/
+[Wed Aug 06 23:44:13.305098 2025] [fcgid:warn] [pid 21264:tid 1268] [client 127.0.0.1:7023] mod_fcgid: read timeout from pipe, referer: http://ituniverse.local/wp-admin/admin.php?page=wt_import_export_for_woo_basic_import
+[Wed Aug 06 23:44:13.316787 2025] [core:error] [pid 21264:tid 1268] [client 127.0.0.1:7023] End of script output before headers: admin-ajax.php, referer: http://ituniverse.local/wp-admin/admin.php?page=wt_import_export_for_woo_basic_import
+[Wed Aug 06 23:44:14.151248 2025] [fcgid:warn] [pid 21264:tid 556] [client 127.0.0.1:7034] mod_fcgid: read timeout from pipe
+[Wed Aug 06 23:44:14.151248 2025] [core:error] [pid 21264:tid 556] [client 127.0.0.1:7034] End of script output before headers: admin-ajax.php
+[Wed Aug 06 23:44:15.210469 2025] [fcgid:warn] [pid 21264:tid 1260] [client 127.0.0.1:7045] mod_fcgid: read timeout from pipe
+[Wed Aug 06 23:44:15.210469 2025] [core:error] [pid 21264:tid 1260] [client 127.0.0.1:7045] End of script output before headers: admin-ajax.php
+[Wed Aug 06 23:44:15.225609 2025] [fcgid:warn] [pid 21264:tid 1284] [client 127.0.0.1:7049] mod_fcgid: read timeout from pipe
+[Wed Aug 06 23:44:15.225609 2025] [core:error] [pid 21264:tid 1284] [client 127.0.0.1:7049] End of script output before headers: admin-ajax.php
+[Wed Aug 06 23:44:15.304742 2025] [fcgid:warn] [pid 21264:tid 1340] [client 127.0.0.1:7053] mod_fcgid: read timeout from pipe
+[Wed Aug 06 23:44:15.304742 2025] [core:error] [pid 21264:tid 1340] [client 127.0.0.1:7053] End of script output before headers: admin-ajax.php
+[Wed Aug 06 23:44:15.460892 2025] [fcgid:warn] [pid 21264:tid 1308] [client 127.0.0.1:7059] mod_fcgid: read timeout from pipe
+[Wed Aug 06 23:44:15.460892 2025] [core:error] [pid 21264:tid 1308] [client 127.0.0.1:7059] End of script output before headers: admin-ajax.php
+[Wed Aug 06 23:44:17.578170 2025] [fcgid:warn] [pid 21264:tid 1252] [client 127.0.0.1:7069] mod_fcgid: read timeout from pipe, referer: http://ituniverse.local/wp-admin/edit.php?post_type=product&orderby=menu_order+title&order=ASC&paged=42&wc-hide-notice=no_secure_connection&_wc_notice_nonce=9f2fc892bf
+[Wed Aug 06 23:44:17.578170 2025] [core:error] [pid 21264:tid 1252] [client 127.0.0.1:7069] End of script output before headers: admin-ajax.php, referer: http://ituniverse.local/wp-admin/edit.php?post_type=product&orderby=menu_order+title&order=ASC&paged=42&wc-hide-notice=no_secure_connection&_wc_notice_nonce=9f2fc892bf
